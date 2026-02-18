@@ -1,0 +1,164 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2b79",
+      "username": "kaushik",
+      "password": "kaushik123",
+      "role": "user",
+      "requiredHours": 5
+    },
+    {
+      "id": "0d89",
+      "username": "kishore",
+      "password": "kishore123",
+      "role": "user",
+      "requiredHours": 9
+    },
+    {
+      "id": "8648",
+      "username": "nithis",
+      "password": "chotu",
+      "role": "user",
+      "requiredHours": 9
+    },
+    {
+      "id": "7ac4",
+      "username": "gopal",
+      "password": "kumar",
+      "role": "user",
+      "requiredHours": 9
+    },
+    {
+      "id": "4922",
+      "username": "tiru",
+      "password": "1234",
+      "role": "user",
+      "requiredHours": 10
+    },
+    {
+      "id": "7200",
+      "username": "ragul",
+      "password": "ragul123",
+      "role": "user",
+      "requiredHours": 9
+    }
+  ],
+  "tasks": [
+    {
+      "id": "3f3f",
+      "userId": "2b79",
+      "taskTitle": "dotnet",
+      "description": "skjdkbjk",
+      "startTime": "05:51",
+      "endTime": "07:25",
+      "totalTime": 1.5666666666666667,
+      "date": "2026-02-11"
+    },
+    {
+      "id": "4a56",
+      "userId": "2b79",
+      "taskTitle": "sdkbdj",
+      "description": "vdkjbnk",
+      "startTime": "08:00",
+      "endTime": "09:30",
+      "totalTime": 1.5,
+      "date": "2026-02-11"
+    },
+    {
+      "id": "819f",
+      "userId": "2b79",
+      "taskTitle": "iuyiurhwt",
+      "description": "trkthrjgt",
+      "startTime": "12:30",
+      "endTime": "14:15",
+      "totalTime": 1.75,
+      "date": "2026-02-11"
+    },
+    {
+      "id": "080d",
+      "userId": "2b79",
+      "taskTitle": "wetgruwg",
+      "description": "ksdjflkdfsl",
+      "startTime": "15:23",
+      "endTime": "15:59",
+      "totalTime": 0.6,
+      "date": "2026-02-11"
+    },
+    {
+      "id": "1292",
+      "userId": "0d89",
+      "taskTitle": "sxgerggxs",
+      "description": "frbdxrtdxtr",
+      "startTime": "04:00",
+      "endTime": "09:00",
+      "totalTime": 5,
+      "date": "2026-02-12"
+    },
+    {
+      "id": "20b8",
+      "userId": "0d89",
+      "taskTitle": "hrdcd",
+      "description": "wkefjhkwrjh",
+      "startTime": "10:02",
+      "endTime": "13:06",
+      "totalTime": 3.066666666666667,
+      "date": "2026-02-12"
+    },
+    {
+      "id": "5c54",
+      "userId": "2b79",
+      "taskTitle": "wujdu7d",
+      "description": "34ik9f8r",
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "totalTime": 5,
+      "date": "2026-02-12"
+    },
+    {
+      "id": "52c5",
+      "userId": "7200",
+      "taskTitle": "Cyber",
+      "description": "security project",
+      "startTime": "11:00",
+      "endTime": "21:00",
+      "totalTime": 10,
+      "date": "2026-02-12"
+    },
+    {
+      "id": "713d",
+      "userId": "2b79",
+      "taskTitle": "Python",
+      "description": "project on python",
+      "startTime": "15:00",
+      "endTime": "20:23",
+      "totalTime": 5.383333333333334,
+      "date": "2026-02-12"
+    },
+    {
+      "id": "01c6",
+      "userId": "2b79",
+      "taskTitle": "Changepond",
+      "description": "assessment test on react",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "totalTime": 2,
+      "date": "2026-02-12"
+    },
+    {
+      "id": "f798",
+      "userId": "2b79",
+      "taskTitle": "Cricket",
+      "description": "Gonna play cricket",
+      "startTime": "18:00",
+      "endTime": "09:57",
+      "totalTime": -8.05,
+      "date": "2026-02-13"
+    }
+  ]
+}
